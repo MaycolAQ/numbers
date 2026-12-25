@@ -1,72 +1,220 @@
-# 🔢 numbers
+# 🔢 Numbers
 
-**[English](#english) · [Español](#español)**
+<div align="center">
 
-Play: [maycolaq.github.io/numbers](https://maycolaq.github.io/numbers/)
+**Un juego de números y una calculadora, todo en una sola experiencia.**
 
-## English
+**A number guessing game and calculator in one interactive experience.**
 
-**numbers** is a bilingual number game and calculator. Switch between modes and languages with the controls at the top of the page.
+[![Abrir demo](https://img.shields.io/badge/%F0%9F%8E%AE_Abrir_demo-d3ff6a?style=for-the-badge&logoColor=17191c)](https://maycolaq.github.io/numbers/)
+[![English](https://img.shields.io/badge/English-252735?style=for-the-badge)](#english)
+[![Español](https://img.shields.io/badge/Espanol-252735?style=for-the-badge)](#espanol)
 
-### Guessing game
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572b6?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
 
-Find the secret number from **1 to 100** in seven guesses. Move the slider, submit a guess, and use the higher/lower hints and visual markers to narrow it down. Start a new round when you finish.
+</div>
 
-### Calculator
+<details open>
+<summary><b>🧭 Navegación / Navigation</b></summary>
 
-Use the on-screen keypad or your keyboard for addition, subtraction, multiplication, division, decimals, sign changes, and percentages. Keyboard shortcuts include number keys, `+`, `-`, `*`, `/`, `Enter`, `Backspace`, and `Escape`.
+- [Español](#espanol)
+- [English](#english)
+- [Cómo jugar / How to play](#como-jugar--how-to-play)
+- [Funcionalidades / Features](#funcionalidades--features)
+- [Ejecución local / Run locally](#ejecucion-local--run-locally)
+- [Archivos / Project files](#archivos--project-files)
+- [Publicación / GitHub Pages](#publicacion--github-pages)
 
-### Run locally
+</details>
 
-Clone the repository and open `index.html` in a browser. No build step, server, or dependencies are required.
+<details>
+<summary><b>🎮 Abrir una vista previa / Open a preview</b></summary>
 
-```bash
-git clone https://github.com/MaycolAQ/numbers.git
-cd numbers
-```
+La versión publicada incluye ambos modos y los dos idiomas:
 
-### Built with
+**[▶ Jugar ahora / Play now](https://maycolaq.github.io/numbers/)**
 
-HTML, CSS, and vanilla JavaScript. The responsive interface supports English and Spanish.
+</details>
 
+<a id="espanol"></a>
 ## Español
 
-**numbers** es un juego de números y una calculadora bilingües. Cambia de modo e idioma con los controles de la parte superior.
+**Numbers** es una aplicación bilingüe con dos experiencias:
 
-### Juego de adivinar
+1. **Adivina el número:** encuentra un número secreto del 1 al 100.
+2. **Calculadora:** suma, resta, multiplica y divide desde los botones o el teclado.
 
-Encuentra el número secreto del **1 al 100** en siete intentos. Mueve el control, prueba un número y usa las pistas de mayor/menor y los marcadores visuales para acercarte. Al terminar, puedes iniciar otra ronda.
+<details>
+<summary><b>Ver instrucciones del juego</b></summary>
 
-### Calculadora
+- Tienes **7 intentos**.
+- Mueve el control o usa las teclas de flecha.
+- Pulsa **Probar suerte** para validar tu apuesta.
+- Usa las pistas visuales para descartar números.
+- Cuando termines, inicia una nueva ronda.
 
-Usa los botones o el teclado para sumar, restar, multiplicar, dividir, escribir decimales, cambiar el signo y calcular porcentajes. Atajos: teclas numéricas, `+`, `-`, `*`, `/`, `Enter`, `Backspace` y `Escape`.
+</details>
 
-### Ejecutar localmente
+<details>
+<summary><b>Ver instrucciones de la calculadora</b></summary>
 
-Clona el repositorio y abre `index.html` en un navegador. No requiere compilación, servidor ni dependencias.
+| Acción | Botón | Teclado |
+| --- | --- | --- |
+| Números | `0–9` | `0–9` |
+| Sumar | `+` | `+` |
+| Restar | `−` | `-` |
+| Multiplicar | `×` | `*` |
+| Dividir | `÷` | `/` |
+| Resultado | `=` | `Enter` |
+| Corregir | — | `Backspace` |
+| Borrar todo | `AC` | `Escape` |
+| Porcentaje | `%` | — |
+| Decimal | `.` | `.` o `,` |
+
+</details>
+
+<a id="english"></a>
+## English
+
+**Numbers** is a bilingual app with two experiences:
+
+1. **Guessing game:** find a secret number from 1 to 100.
+2. **Calculator:** add, subtract, multiply, and divide using the keypad or keyboard.
+
+<details>
+<summary><b>View game instructions</b></summary>
+
+- You have **7 attempts**.
+- Move the slider or use the arrow keys.
+- Press **Make a guess** to submit.
+- Use the higher/lower hints and number markers to narrow it down.
+- Start a new round when the game ends.
+
+</details>
+
+<details>
+<summary><b>View calculator instructions</b></summary>
+
+| Action | Button | Keyboard |
+| --- | --- | --- |
+| Numbers | `0–9` | `0–9` |
+| Add | `+` | `+` |
+| Subtract | `−` | `-` |
+| Multiply | `×` | `*` |
+| Divide | `÷` | `/` |
+| Result | `=` | `Enter` |
+| Backspace | — | `Backspace` |
+| Clear all | `AC` | `Escape` |
+| Percent | `%` | — |
+| Decimal | `.` | `.` or `,` |
+
+</details>
+
+<a id="como-jugar--how-to-play"></a>
+## Cómo jugar / How to play
+
+<details open>
+<summary><b>1. Elige un modo / Choose a mode</b></summary>
+
+Usa los controles superiores para cambiar entre **Adivinar** y **Calculadora**.
+
+Use the top controls to switch between **Guess** and **Calculator**.
+
+</details>
+
+<details open>
+<summary><b>2. Cambia de idioma / Change language</b></summary>
+
+Pulsa **ES** o **EN** para actualizar toda la interfaz.
+
+Press **ES** or **EN** to update the full interface.
+
+</details>
+
+<details>
+<summary><b>3. Juega o calcula / Play or calculate</b></summary>
+
+En el juego puedes seguir el mapa de intentos. En la calculadora puedes usar los botones o el teclado.
+
+In the game, follow the guesses on the number map. In the calculator, use the buttons or keyboard.
+
+</details>
+
+<a id="funcionalidades--features"></a>
+## Funcionalidades / Features
+
+| Español | English |
+| --- | --- |
+| Juego de 1 a 100 con siete intentos | 1–100 guessing game with seven attempts |
+| Pistas visuales y marcadores | Visual hints and guess markers |
+| Calculadora completa | Full calculator |
+| Atajos de teclado | Keyboard shortcuts |
+| Español e inglés | English and Spanish |
+| Diseño adaptable | Responsive design |
+| Sin dependencias | Dependency-free |
+
+<a id="ejecucion-local--run-locally"></a>
+## Ejecucion local / Run locally
+
+No necesitas compilación, servidor ni dependencias. / No build step, server, or dependencies are required.
 
 ```bash
 git clone https://github.com/MaycolAQ/numbers.git
 cd numbers
 ```
 
-### Tecnologías
+Abre `index.html` directamente en el navegador.
 
-HTML, CSS y JavaScript sin frameworks. La interfaz adaptable está disponible en inglés y español.
+Open `index.html` directly in a browser.
 
-## Project files / Archivos del proyecto
+<details>
+<summary><b>Ejecutar con Python / Run with Python</b></summary>
+
+```bash
+python3 -m http.server 8000
+```
+
+Luego abre [http://localhost:8000](http://localhost:8000).
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+</details>
+
+## Tecnologías / Built with
+
+<details open>
+<summary><b>Stack técnico / Tech stack</b></summary>
+
+- HTML5 semántico / Semantic HTML5
+- CSS moderno y adaptable / Modern responsive CSS
+- JavaScript sin frameworks / Framework-free JavaScript
+
+</details>
+
+<a id="archivos--project-files"></a>
+## Archivos / Project files
 
 ```text
 numbers/
-├── index.html   # Page structure / Estructura de la página
-├── style.css    # Responsive styles / Estilos adaptables
-├── script.js    # Game, calculator, and language logic / Lógica del juego, calculadora e idiomas
-├── favicon.svg  # Site icon / Icono del sitio
-└── README.md    # Project guide / Guía del proyecto
+├── index.html   # Structure / Estructura
+├── style.css    # Styles / Estilos
+├── script.js    # Game, calculator, and i18n
+├── favicon.svg  # Site icon / Icono
+└── README.md    # Interactive guide / Guía interactiva
 ```
 
-## Publish with GitHub Pages / Publicar con GitHub Pages
+<a id="publicacion--github-pages"></a>
+## Publicacion / GitHub Pages
 
-The site is served from the `main` branch and repository root (`/(root)`). Changes pushed to `main` may take a few minutes to appear.
+El sitio se publica desde la rama `main` y la carpeta raíz del repositorio. Los cambios pueden tardar unos minutos en aparecer.
 
-El sitio se publica desde la rama `main` y la carpeta raíz del repositorio (`/(root)`). Los cambios subidos a `main` pueden tardar unos minutos en aparecer.
+The site is published from the `main` branch and the repository root. Changes may take a few minutes to appear.
+
+<div align="right">
+
+[⬆ Volver arriba / Back to top](#-numbers)
+
+</div>
