@@ -1,58 +1,72 @@
 # 🔢 numbers
 
-Un minijuego web para poner a prueba tu intuición: encuentra el número secreto entre **1 y 100** antes de quedarte sin intentos.
+**[English](#english) · [Español](#español)**
 
-**Jugar:** [maycolaq.github.io/numbers](https://maycolaq.github.io/numbers/)
+Play: [maycolaq.github.io/numbers](https://maycolaq.github.io/numbers/)
 
-## Cómo jugar
+## English
 
-1. Mueve el control deslizante para elegir un número.
-2. Pulsa **Probar suerte**.
-3. Usa las pistas y las marcas del mapa para acercarte.
-4. Encuentra el número en un máximo de **7 intentos**. Después, puedes iniciar otra ronda.
+**numbers** is a bilingual number game and calculator. Switch between modes and languages with the controls at the top of the page.
 
-## Funciones
+### Guessing game
 
-- Escala interactiva que sigue tu selección.
-- Pistas para saber si el número secreto es más alto o más bajo.
-- Marcadores visuales para revisar tus intentos anteriores.
-- Mensajes de victoria y opción para jugar otra ronda.
-- Diseño adaptable a teléfonos y computadoras.
-- Interfaz en español y controles accesibles por teclado.
+Find the secret number from **1 to 100** in seven guesses. Move the slider, submit a guess, and use the higher/lower hints and visual markers to narrow it down. Start a new round when you finish.
 
-## Tecnologías
+### Calculator
 
-- **HTML** para la estructura.
-- **CSS** para el diseño, las animaciones y la adaptación a distintas pantallas.
-- **JavaScript** para las reglas, las pistas y las interacciones.
+Use the on-screen keypad or your keyboard for addition, subtraction, multiplication, division, decimals, sign changes, and percentages. Keyboard shortcuts include number keys, `+`, `-`, `*`, `/`, `Enter`, `Backspace`, and `Escape`.
 
-No usa frameworks ni necesita instalar dependencias.
+### Run locally
 
-## Ejecutarlo en tu computadora
-
-Clona el repositorio y abre `index.html` en un navegador:
+Clone the repository and open `index.html` in a browser. No build step, server, or dependencies are required.
 
 ```bash
 git clone https://github.com/MaycolAQ/numbers.git
 cd numbers
 ```
 
-También puedes descargar el proyecto como ZIP desde GitHub. No hace falta iniciar un servidor.
+### Built with
 
-## Archivos principales
+HTML, CSS, and vanilla JavaScript. The responsive interface supports English and Spanish.
+
+## Español
+
+**numbers** es un juego de números y una calculadora bilingües. Cambia de modo e idioma con los controles de la parte superior.
+
+### Juego de adivinar
+
+Encuentra el número secreto del **1 al 100** en siete intentos. Mueve el control, prueba un número y usa las pistas de mayor/menor y los marcadores visuales para acercarte. Al terminar, puedes iniciar otra ronda.
+
+### Calculadora
+
+Usa los botones o el teclado para sumar, restar, multiplicar, dividir, escribir decimales, cambiar el signo y calcular porcentajes. Atajos: teclas numéricas, `+`, `-`, `*`, `/`, `Enter`, `Backspace` y `Escape`.
+
+### Ejecutar localmente
+
+Clona el repositorio y abre `index.html` en un navegador. No requiere compilación, servidor ni dependencias.
+
+```bash
+git clone https://github.com/MaycolAQ/numbers.git
+cd numbers
+```
+
+### Tecnologías
+
+HTML, CSS y JavaScript sin frameworks. La interfaz adaptable está disponible en inglés y español.
+
+## Project files / Archivos del proyecto
 
 ```text
 numbers/
-├── index.html   # Contenido y controles del juego
-├── style.css    # Diseño visual y estilos responsivos
-├── script.js    # Lógica del juego
-└── README.md    # Información del proyecto
+├── index.html   # Page structure / Estructura de la página
+├── style.css    # Responsive styles / Estilos adaptables
+├── script.js    # Game, calculator, and language logic / Lógica del juego, calculadora e idiomas
+├── favicon.svg  # Site icon / Icono del sitio
+└── README.md    # Project guide / Guía del proyecto
 ```
 
-## Publicación
+## Publish with GitHub Pages / Publicar con GitHub Pages
 
-El sitio se publica con **GitHub Pages** desde la rama `main` y la carpeta raíz (`/(root)`). Cada cambio subido a esa rama puede tardar unos minutos en aparecer en la página.
+The site is served from the `main` branch and repository root (`/(root)`). Changes pushed to `main` may take a few minutes to appear.
 
----
-
-Proyecto personal para aprender y practicar programación web. ¡Gracias por jugar!
+El sitio se publica desde la rama `main` y la carpeta raíz del repositorio (`/(root)`). Los cambios subidos a `main` pueden tardar unos minutos en aparecer.

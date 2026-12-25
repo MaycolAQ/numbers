@@ -6,44 +6,54 @@
     <meta name="theme-color" content="#11131d" />
     <meta
       name="description"
-      content="Un minijuego interactivo para poner a prueba tu intuición con los números."
+      content="Un juego de números y una calculadora interactiva, en español e inglés."
     />
-    <title>NUMBERS — ¿Qué número estoy pensando?</title>
+    <title>NUMBERS — Adivina el número</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
     <main class="game-shell">
       <header class="topbar">
-        <a class="wordmark" href="#" aria-label="Numbers, inicio">
+        <a class="wordmark" href="#" data-i18n-aria="app.home">
           <span class="wordmark-icon" aria-hidden="true">#</span>
           <span>numbers</span>
         </a>
-        <span class="topbar-label"><span class="status-dot"></span> JUEGO RÁPIDO</span>
+        <div class="topbar-controls">
+          <nav class="mode-switch" aria-label="Modos" data-i18n-aria="app.modes">
+            <button class="mode-button active" type="button" data-mode="game" aria-pressed="true" data-i18n="app.gameMode">Adivinar</button>
+            <button class="mode-button" type="button" data-mode="calculator" aria-pressed="false" data-i18n="app.calculatorMode">Calculadora</button>
+          </nav>
+          <div class="language-switch" role="group" aria-label="Idioma" data-i18n-aria="app.language">
+            <button class="language-button active" type="button" data-language="es" aria-pressed="true">ES</button>
+            <button class="language-button" type="button" data-language="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
       </header>
 
-      <section class="game-card" aria-labelledby="game-title">
+      <section class="game-card mode-view" id="game-view" aria-labelledby="game-title">
         <div class="game-copy">
-          <p class="eyebrow">UN RETO PARA TU INTUICIÓN</p>
-          <h1 id="game-title">¿Qué número<br />estoy pensando<span>?</span></h1>
-          <p class="intro">
+          <p class="eyebrow" data-i18n="game.eyebrow">UN RETO PARA TU INTUICIÓN</p>
+          <h1 id="game-title" data-i18n-html="game.title" data-i18n-aria="game.titleAria">¿Qué número<br />estoy pensando<span>?</span></h1>
+          <p class="intro" data-i18n-html="game.intro">
             Estoy pensando en un número del <strong>1 al 100</strong>.
             ¿Puedes encontrarlo?
           </p>
 
-          <div class="attempts" aria-label="Intentos restantes">
+          <div class="attempts" id="attempts" aria-label="Intentos restantes">
             <div class="attempts-copy">
-              <span class="attempts-label">INTENTOS</span>
+              <span class="attempts-label" data-i18n="game.attempts">INTENTOS</span>
               <span class="attempts-count"><span id="attempts-left">7</span><span class="attempts-total"> / 7</span></span>
             </div>
             <div class="attempt-dots" id="attempt-dots" aria-hidden="true"></div>
           </div>
 
           <form id="guess-form">
-            <label class="guess-label" for="guess-slider">ELIGE TU NÚMERO</label>
+            <label class="guess-label" for="guess-slider" data-i18n="game.chooseNumber">ELIGE TU NÚMERO</label>
             <div class="number-display" aria-live="polite">
               <span id="guess-value">50</span>
-              <span class="number-display-caption">TU APUESTA</span>
+              <span class="number-display-caption" data-i18n="game.yourGuess">TU APUESTA</span>
             </div>
             <input
               id="guess-slider"
@@ -56,7 +66,7 @@
             />
             <div class="range-ends" id="range-help"><span>1</span><span>100</span></div>
             <button class="guess-button" id="guess-button" type="submit">
-              <span>Probar suerte</span><span aria-hidden="true">↗</span>
+              <span data-i18n="game.submit">Probar suerte</span><span aria-hidden="true">↗</span>
             </button>
           </form>
 
@@ -65,10 +75,10 @@
           </p>
         </div>
 
-        <aside class="visual-panel" aria-label="Visualización de tus intentos">
+        <aside class="visual-panel" aria-label="Visualización de tus intentos" data-i18n-aria="game.visualLabel">
           <div class="visual-topline">
-            <span>MAPA DE NÚMEROS</span>
-            <span class="live-label"><span class="status-dot"></span> EN VIVO</span>
+            <span data-i18n="game.numberMap">MAPA DE NÚMEROS</span>
+            <span class="live-label"><span class="status-dot"></span><span data-i18n="app.live">EN VIVO</span></span>
           </div>
           <div class="orbit-art" aria-hidden="true">
             <div class="orbit orbit-one"></div>
@@ -93,16 +103,63 @@
           </div>
           <div class="visual-footer">
             <span id="map-caption">Tu intuición, en el mapa.</span>
-            <span class="round-label">RONDA 01</span>
+            <span class="round-label" data-i18n="game.round">RONDA 01</span>
           </div>
           <button class="restart-button" id="restart-button" type="button" hidden>
-            Jugar otra vez <span aria-hidden="true">↻</span>
+            <span data-i18n="game.restart">Jugar otra vez</span><span aria-hidden="true">↻</span>
           </button>
         </aside>
       </section>
 
+      <section class="calculator-view mode-view" id="calculator-view" aria-labelledby="calculator-title" hidden>
+        <div class="calculator-copy">
+          <p class="eyebrow" data-i18n="calculator.eyebrow">HERRAMIENTAS PARA JUGAR CON LOS NÚMEROS</p>
+          <h1 id="calculator-title" data-i18n-html="calculator.title" data-i18n-aria="calculator.titleAria">Una calculadora<br />sencilla<span>.</span></h1>
+          <p class="intro" data-i18n="calculator.intro">
+            Haz cuentas rápidas con una calculadora que también puedes manejar desde el teclado.
+          </p>
+          <div class="calculator-tip">
+            <span class="tip-icon" aria-hidden="true">⌨</span>
+            <p data-i18n="calculator.tip">Consejo: también puedes usar las teclas numéricas, +, −, ×, ÷ y Enter.</p>
+          </div>
+        </div>
+
+        <aside class="calculator-card" aria-label="Calculadora" data-i18n-aria="calculator.label">
+          <div class="calculator-screen">
+            <p class="calculator-expression" id="calculator-expression" aria-live="polite"></p>
+            <output class="calculator-display" id="calculator-display" aria-live="polite" aria-label="Pantalla">0</output>
+          </div>
+          <div class="calculator-keys" id="calculator-keys" role="group" aria-label="Teclas de la calculadora" data-i18n-aria="calculator.keys">
+            <button class="calc-key calc-key-utility" type="button" data-calc-action="clear" data-i18n-aria="calculator.clear">AC</button>
+            <button class="calc-key calc-key-utility" type="button" data-calc-action="sign" data-i18n-aria="calculator.sign">±</button>
+            <button class="calc-key calc-key-utility" type="button" data-calc-action="percent" data-i18n-aria="calculator.percent">%</button>
+            <button class="calc-key calc-key-operator" type="button" data-calc-action="divide" data-i18n-aria="calculator.divide">÷</button>
+
+            <button class="calc-key" type="button" data-calc-digit="7">7</button>
+            <button class="calc-key" type="button" data-calc-digit="8">8</button>
+            <button class="calc-key" type="button" data-calc-digit="9">9</button>
+            <button class="calc-key calc-key-operator" type="button" data-calc-action="multiply" data-i18n-aria="calculator.multiply">×</button>
+
+            <button class="calc-key" type="button" data-calc-digit="4">4</button>
+            <button class="calc-key" type="button" data-calc-digit="5">5</button>
+            <button class="calc-key" type="button" data-calc-digit="6">6</button>
+            <button class="calc-key calc-key-operator" type="button" data-calc-action="subtract" data-i18n-aria="calculator.subtract">−</button>
+
+            <button class="calc-key" type="button" data-calc-digit="1">1</button>
+            <button class="calc-key" type="button" data-calc-digit="2">2</button>
+            <button class="calc-key" type="button" data-calc-digit="3">3</button>
+            <button class="calc-key calc-key-operator" type="button" data-calc-action="add" data-i18n-aria="calculator.add">+</button>
+
+            <button class="calc-key calc-key-zero" type="button" data-calc-digit="0">0</button>
+            <button class="calc-key" type="button" data-calc-action="decimal" data-i18n-aria="calculator.decimal">.</button>
+            <button class="calc-key calc-key-equals" type="button" data-calc-action="equals" data-i18n-aria="calculator.equals">=</button>
+          </div>
+          <p class="calculator-note" id="calculator-note" role="status" aria-live="polite"></p>
+        </aside>
+      </section>
+
       <footer class="page-footer">
-        <span>HECHO PARA JUGAR CON LOS NÚMEROS</span>
+        <span data-i18n="app.footer">HECHO PARA JUGAR CON LOS NÚMEROS</span>
         <span>01 — 100 <span class="footer-star">✳</span></span>
       </footer>
     </main>
